@@ -169,8 +169,12 @@ EVORIA menggunakan arsitektur client-server. Frontend React berkomunikasi dengan
 - **Code Editor** — disarankan menggunakan Visual Studio Code untuk mengelola kode program.
 ---
 ## ⚙️ Instalasi Cepat
+
 ---
+
 ### 1. Clone Repository
+
+Clone repository ke komputer:
 
 ```bash
 git clone https://github.com/RifkyPasya/sistem-pendaftaran-event-dan-pengelolaan-event.git
@@ -178,22 +182,23 @@ git clone https://github.com/RifkyPasya/sistem-pendaftaran-event-dan-pengelolaan
 
 ### 2. Persiapan Backend
 
-- Pindahkan folder proyek ke direktori `htdocs` pada XAMPP.
-- Buka XAMPP Control Panel, kemudian jalankan **Apache** dan **MySQL**.
-- Buka phpMyAdmin melalui `http://localhost/phpmyadmin`.
-- Buat database dengan nama `db_evoria`.
-- Import file database SQL proyek ke database tersebut.
-- Sesuaikan konfigurasi koneksi database pada file `koneksi.php` jika diperlukan.
+1. Salin folder `Source Code` ke direktori `htdocs` pada XAMPP.
+2. Jalankan **Apache** dan **MySQL** melalui XAMPP Control Panel.
+3. Buka phpMyAdmin melalui `http://localhost/phpmyadmin`.
+4. Buat database baru dengan nama `db_evoria`.
+5. Pilih database tersebut, kemudian import file `Database/db_evoria.sql` dari hasil clone repository.
+6. Periksa konfigurasi koneksi database pada `api/koneksi.php`. Sesuaikan host, username, password, dan nama database jika diperlukan.
+7. Pastikan alamat API pada frontend sudah sesuai dengan lokasi folder aplikasi di `htdocs`.
 
 ### 3. Instalasi Frontend
 
-Buka terminal pada folder frontend yang berisi file `package.json`, kemudian jalankan:
+Buka terminal pada folder `Source Code` yang berisi file `package.json`, kemudian jalankan:
 
 ```bash
 npm install
 ```
 
-### 4. Jalankan Aplikasi
+### 4. Menjalankan Aplikasi
 
 Jalankan frontend menggunakan perintah:
 
@@ -201,18 +206,18 @@ Jalankan frontend menggunakan perintah:
 npm run dev
 ```
 
-Buka aplikasi melalui browser:
+Setelah Vite berjalan, buka alamat berikut melalui browser:
 
 ```text
 http://localhost:5173
 ```
 
-Pastikan Apache dan MySQL pada XAMPP tetap berjalan agar frontend dapat berkomunikasi dengan backend PHP dan database.
+Pastikan Apache dan MySQL tetap berjalan agar frontend dapat berkomunikasi dengan backend PHP dan database.
 
 ### 5. Login Aplikasi
 
-- **Peserta:** buat akun terlebih dahulu melalui halaman registrasi.
-- **Admin:** masuk menggunakan akun admin yang telah disiapkan pada database EVORIA.
+- **Peserta:** Buat akun terlebih dahulu melalui halaman registrasi.
+- **Admin:** Login menggunakan akun admin yang telah disiapkan untuk aplikasi EVORIA.
 ---
 ## 📁 Struktur Proyek
 ---
