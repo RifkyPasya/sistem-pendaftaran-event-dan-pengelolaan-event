@@ -190,7 +190,19 @@ git clone https://github.com/RifkyPasya/sistem-pendaftaran-event-dan-pengelolaan
 6. Periksa konfigurasi koneksi database pada `api/koneksi.php`. Sesuaikan host, username, password, dan nama database jika diperlukan.
 7. Pastikan alamat API pada frontend sudah sesuai dengan lokasi folder aplikasi di `htdocs`.
 
-### 3. Instalasi Frontend
+### 3. Persiapan Frontend
+
+- Pastikan **Node.js** sudah terinstal pada komputer.
+- Periksa instalasi melalui terminal:
+
+```bash
+node -v
+npm -v
+```
+
+Jika kedua perintah menampilkan versi, Node.js dan npm sudah siap digunakan.
+
+### 4. Instalasi Frontend
 
 Buka terminal pada folder `Source Code` yang berisi file `package.json`, kemudian jalankan:
 
@@ -198,7 +210,7 @@ Buka terminal pada folder `Source Code` yang berisi file `package.json`, kemudia
 npm install
 ```
 
-### 4. Menjalankan Aplikasi
+### 5. Menjalankan Aplikasi
 
 Jalankan frontend menggunakan perintah:
 
@@ -206,18 +218,7 @@ Jalankan frontend menggunakan perintah:
 npm run dev
 ```
 
-Setelah Vite berjalan, buka alamat berikut melalui browser:
-
-```text
-http://localhost:5173
-```
-
-Pastikan Apache dan MySQL tetap berjalan agar frontend dapat berkomunikasi dengan backend PHP dan database.
-
-### 5. Login Aplikasi
-
-- **Peserta:** Buat akun terlebih dahulu melalui halaman registrasi.
-- **Admin:** Login menggunakan akun admin yang telah disiapkan untuk aplikasi EVORIA.
+Setelah Vite berjalan, buka alamat lokal yang ditampilkan pada terminal melalui browser.
 ---
 ## 📁 Struktur Proyek
 ---
