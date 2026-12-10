@@ -1,0 +1,207 @@
+
+/* Halaman Login */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #F4F6F2;
+}
+
+/* Card Login */
+.login-card {
+  position: relative;
+  width: 560px;
+  height: 680px;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+}
+
+/* Branding */
+.login-brand {
+  position: absolute;
+  left: 30px;
+  top: 35px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-brand span {
+  font-family: "Inter", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 27px;
+  color: #24594C;
+}
+
+.login-brand img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+/* Heading */
+.login-heading {
+  position: absolute;
+  left: 30px;
+  top: 100px;
+}
+
+.login-heading h1 {
+  font-family: "Inter", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 34px;
+  color: #26352F;
+}
+
+.login-heading p {
+  margin-top: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+}
+
+/* Form Login */
+.login-form {
+  position: absolute;
+  top: 199px;
+  left: 40px;
+  width: 480px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 17px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+}
+
+.login-form > input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  margin-top: 5px;
+  margin-bottom: 37px;
+  padding: 0 11px;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: #26352F;
+}
+
+.login-form > input::placeholder {
+  color: #858A86;
+  opacity: 1;
+}
+
+/* Password Field */
+.password-field {
+  position: relative;
+  width: 100%;
+  height: 48px;
+  margin-top: 5px;
+}
+
+.password-field input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  padding: 0 40px 0 11px;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: #26352F;
+}
+
+.password-field input::placeholder {
+  color: #858A86;
+  opacity: 1;
+}
+
+.password-field button {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.password-field button img {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+
+/* Tombol Login */
+.login-button {
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  margin-top: 28px;
+  background: #24594C;
+  border: none;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0.08em;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-button:hover {
+  background: #194638;
+}
+
+/* Register Link */
+.register-link {
+  position: absolute;
+  left: 52px;
+  top: 489px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0.04em;
+}
+
+.register-link span {
+  color: #000000;
+}
+
+.register-link a {
+  color: #24594C;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.register-link a:hover {
+  color: #194638;
+}

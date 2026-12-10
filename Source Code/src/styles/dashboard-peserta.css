@@ -1,0 +1,487 @@
+
+/* ==============================
+   Dashboard Peserta
+============================== */
+
+.dashboard-peserta {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #F4F6F2;
+}
+
+
+/* ==============================
+   Sidebar
+============================== */
+
+.sidebar {
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+}
+
+/* Branding */
+
+.sidebar-brand {
+  position: absolute;
+  top: 31px;
+  left: 24px;
+  font-family: "Inter", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 27px;
+  letter-spacing: 0.08em;
+  color: #24594C;
+}
+
+/* Menu */
+
+.sidebar-menu {
+  position: absolute;
+  top: 125px;
+  left: 16px;
+  width: 208px;
+}
+
+
+.menu-item {
+  position: absolute;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 208px;
+  height: 48px;
+  padding-left: 0;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #858A86;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+/* Menu Aktif */
+.menu-item.active {
+  color: #24594C;
+  background: #E8EFEA;
+}
+
+/* Hover Menu */
+.menu-item:hover {
+  color: #24594C;
+  background: #E8EFEA;
+}
+
+/* Posisi Menu Dashboard */
+.menu-item:nth-child(1) {
+  top: 20px;
+}
+
+/* Posisi Menu Explore Events */
+.menu-item:nth-child(2) {
+  top: 165px;
+}
+
+/* Posisi Menu My Events */
+.menu-item:nth-child(3) {
+  top: 310px;
+}
+
+
+/* Profile */
+
+.sidebar-profile {
+  position: absolute;
+  top: 870px;
+  left: 16px;
+  width: 208px;
+}
+
+.profile-info {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  width: 100%;
+  padding: 12px 14px;
+  background: #E8EFEA;
+  border-radius: 10px;
+  gap: 5px;
+}
+
+.profile-name {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  color: #26352F;
+}
+
+.profile-role {
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 13px;
+  letter-spacing: 0.04em;
+  color: #858A86;
+}
+
+/* Logout */
+
+.sidebar-logout {
+  position: absolute;
+  top: 950px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 208px;
+  height: 44px;
+  background: #F4F6F2;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 17px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+  border: none;
+  outline: none;
+  background: transparent;
+  box-shadow: none;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.sidebar-logout:hover {
+  color: #24594C;
+  background: #E8EFEA;
+}
+
+/* ==============================
+   Main Content
+============================== */
+
+.main-content {
+  position: relative;
+  margin-left: 280px;
+  padding: 36px 40px 40px 0;
+  width: calc(100% - 320px);
+  box-sizing: border-box;
+}
+
+/* Heading */
+
+.main-heading {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: 385px;
+  height: 31px;
+  font-family: "Inter", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 31px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+  white-space: nowrap;
+}
+
+.main-subtitle {
+  position: absolute;
+  top: 90px;
+  left: 0;
+  width: 652px;
+  height: 17px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+  white-space: nowrap;
+}
+
+/* ==============================
+   Welcome Banner
+============================== */
+
+.welcome-banner {
+  box-sizing: border-box;
+  position: absolute;
+  top: 160px;
+  left: 0;
+  width: 100%;
+  height: 230px;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+}
+
+.welcome-banner h2 {
+  position: absolute;
+  top: 42px;
+  left: 35px;
+  width: 521px;
+  height: 34px;
+  font-family: "Inter", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 34px;
+  letter-spacing: 0.08em;
+  color: #24594C;
+  white-space: nowrap;
+}
+
+.welcome-banner p {
+  position: absolute;
+  top: 87px;
+  left: 35px;
+  width: 526px;
+  height: 17px;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+  opacity: 0.8;
+  white-space: nowrap;
+}
+
+/* Banner Decoration */
+
+.banner-decoration {
+  position: absolute;
+  top: 36.84px;
+  left: auto;
+  right: 45px;
+  width: 120px;
+  height: 120px;
+  background: #FFF0E9;
+  border-radius: 24px;
+  transform: rotate(12deg);
+}
+
+.banner-circle {
+  position: absolute;
+  top: 10px;
+  left: auto;
+  right: 25px;
+  width: 36px;
+  height: 36px;
+  background: #FFAE91;
+  border-radius: 50%;
+}
+
+/* ==============================
+   Upcoming Events
+============================== */
+
+.featured-section {
+  position: absolute;
+  top: 500px;
+  left: 0;
+}
+
+.featured-section h2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 27px;
+  font-family: "Inter", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 27px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+  white-space: nowrap;
+}
+
+.featured-section p {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 218px;
+  height: 18px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+  white-space: nowrap;
+}
+
+/* ==============================
+   Event Cards
+============================== */
+
+.event-cards {
+  position: absolute;
+  top: 600px;
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.event-card {
+  box-sizing: border-box;
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  height: 290px;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+}
+
+/* Event Image */
+.event-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background-color: #E8EFEA;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  border-radius: 10px 10px 0 0;
+}
+
+.event-image::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  background-image: inherit;
+  background-size: cover;
+  background-position: center;
+  filter: blur(10px);
+  opacity: 0.7;
+}
+
+.event-image img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Event Badge */
+.event-badge {
+  position: absolute;
+  top: 159px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 124px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFF0E9;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 11px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #26352F;
+}
+
+/* Event Name */
+.event-name {
+  position: absolute;
+  top: 192px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 19px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 19px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+  white-space: nowrap;
+}
+
+/* Event Date */
+.event-date {
+  position: absolute;
+  top: 221px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 15px;
+}
+
+.event-date span {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+  white-space: nowrap;
+}
+
+/* Event Location */
+.event-location {
+  position: absolute;
+  top: 245px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 15px;
+}
+
+.location-text {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+  white-space: nowrap;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-brand img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}

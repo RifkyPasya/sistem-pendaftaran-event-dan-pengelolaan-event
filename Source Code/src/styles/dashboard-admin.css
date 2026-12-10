@@ -1,0 +1,366 @@
+
+/* ==============================
+   Sidebar Admin
+============================== */
+
+.sidebar-admin {
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  z-index: 100;
+}
+
+/* Branding */
+
+.admin-brand {
+  position: absolute;
+  top: 31px;
+  left: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-brand h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 27px;
+  letter-spacing: 0.08em;
+  color: #24594C;
+}
+
+.admin-brand img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+/* Menu */
+
+.admin-menu {
+  position: absolute;
+  top: 125px;
+  left: 16px;
+  width: 208px;
+  height: 600px;
+  display: block;
+  margin: 0;
+}
+
+.admin-menu-item {
+  position: absolute;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 208px;
+  height: 48px;
+  padding-left: 0;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #858A86;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+/* Posisi Menu Dashboard */
+
+.admin-menu-item:nth-child(1) {
+  top: 20px;
+}
+
+/* Posisi Menu Manage Events */
+
+.admin-menu-item:nth-child(2) {
+  top: 165px;
+}
+
+/* Posisi Menu Create Event */
+
+.admin-menu-item:nth-child(3) {
+  top: 310px;
+}
+
+/* Posisi Menu Participant Data */
+
+.admin-menu-item:nth-child(4) {
+  top: 455px;
+}
+
+/* Menu Aktif */
+
+.admin-menu-item.active {
+  color: #24594C;
+  background: #E8EFEA;
+}
+
+/* Hover Menu */
+
+.admin-menu-item:hover {
+  color: #24594C;
+  background: #E8EFEA;
+}
+
+
+/* Profil Admin */
+
+.admin-profile {
+  position: absolute;
+  top: 870px;
+  left: 16px;
+  width: 208px;
+}
+
+.admin-profile-info {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 12px 14px;
+  background: #E8EFEA;
+  border-radius: 10px;
+  gap: 5px;
+}
+
+.admin-profile-info h4 {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  color: #26352F;
+}
+
+.admin-profile-info p {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 13px;
+  letter-spacing: 0.04em;
+  color: #858A86;
+}
+
+/* Logout */
+
+.admin-logout {
+  position: absolute;
+  top: 950px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 208px;
+  height: 44px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 17px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.admin-logout:hover {
+  color: #24594C;
+  background: #E8EFEA;
+}
+
+
+/* ==============================
+   Dashboard Admin
+============================== */
+
+.dashboard-admin-page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #F4F6F2;
+}
+
+.dashboard-admin-main {
+  position: relative;
+  margin-left: 280px;
+  padding: 36px 40px 60px 0;
+  width: calc(100% - 320px);
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Heading */
+
+.dashboard-admin-heading h1 {
+  font-family: "Inter", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #293630;
+}
+
+.dashboard-admin-heading p {
+  margin-top: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: #858B87;
+}
+
+/* Statistics */
+
+.admin-statistics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 38px;
+}
+
+.admin-stat-card {
+  height: 158px;
+  padding: 28px 30px;
+  background-color: #FFFFFF;
+  border: 1px solid #E0E5E1;
+  border-radius: 13px;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.18);
+  box-sizing: border-box;
+}
+
+.admin-stat-card p {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #858B87;
+}
+
+.admin-stat-card h2 {
+  margin-top: 14px;
+  font-family: "Inter", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #315F52;
+}
+
+.admin-stat-card span {
+  display: block;
+  margin-top: 5px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: #858B87;
+}
+
+/* Upcoming Events */
+
+.upcoming-events-section {
+  margin-top: 53px;
+}
+
+.upcoming-events-heading h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #293630;
+}
+
+.upcoming-events-heading p {
+  margin-top: 7px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #858B87;
+}
+
+.upcoming-events-card {
+  margin-top: 20px;
+  padding: 0 25px;
+  background-color: #FFFFFF;
+  border: 1px solid #E0E5E1;
+  border-radius: 13px;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.18);
+}
+
+.upcoming-event-item {
+  min-height: 99px;
+  display: grid;
+  grid-template-columns: 68px minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 22px;
+  border-bottom: 1px solid #E0E5E1;
+}
+
+.upcoming-event-item:last-child {
+  border-bottom: none;
+}
+
+.upcoming-event-date {
+  width: 68px;
+  height: 53px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FBF0EB;
+  border-radius: 10px;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.2);
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #315F52;
+}
+
+.upcoming-event-info h3 {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #293630;
+}
+
+.upcoming-event-info p {
+  margin-top: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: #858B87;
+}
+
+.upcoming-event-participants span {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: #858B87;
+}
+
+.upcoming-event-participants h4 {
+  margin-top: 6px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #315F52;
+}
+
+.upcoming-events-card.empty {
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}

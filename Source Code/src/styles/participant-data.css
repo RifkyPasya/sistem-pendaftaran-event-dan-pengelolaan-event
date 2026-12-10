@@ -1,0 +1,180 @@
+
+/* ==============================
+   Participant Data Page
+============================== */
+
+.participant-data-page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background: #F4F6F2;
+}
+
+.participant-data-main {
+  position: relative;
+  margin-left: 280px;
+  padding: 36px 40px 60px 0;
+  width: calc(100% - 320px);
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* ==============================
+   Heading
+============================== */
+
+.participant-data-heading h1 {
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 31px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+}
+
+.participant-data-heading p {
+  margin-top: 9px;
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+}
+
+/* ==============================
+   Pilih Event
+============================== */
+
+.participant-event-filter {
+  margin-top: 37px;
+}
+
+.participant-event-filter label {
+  display: block;
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+}
+
+.participant-event-select {
+  position: relative;
+  width: 400px;
+  margin-top: 12px;
+}
+
+.participant-event-select select {
+  display: block;
+  width: 100%;
+  height: 44px;
+  padding: 0 35px 0 15px;
+  appearance: none;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+  outline: none;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.participant-event-select select:focus {
+  border-color: #568D78;
+}
+
+.participant-select-arrow {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  display: flex;
+  pointer-events: none;
+}
+
+/* ==============================
+   Container Data Peserta
+============================== */
+
+.participant-data-container {
+  position: relative;
+  width: 100%;
+  height: 700px;
+  margin-top: 28px;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  border-radius: 12px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* ==============================
+   Header Tabel
+============================== */
+
+.participant-table-header {
+  display: grid;
+  grid-template-columns: 5% 21% 26% 21% 27%;
+  align-items: center;
+  height: 61px;
+  padding: 0 24px;
+  border-bottom: 1px solid #E1E7E3;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #FFFFFF;
+}
+
+.participant-table-header span {
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+}
+
+/* ==============================
+   Baris Data Peserta
+============================== */
+
+.participant-table-row {
+  display: grid;
+  grid-template-columns: 5% 21% 26% 21% 27%;
+  align-items: center;
+  min-height: 64px;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.participant-table-row span {
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+}
+
+/* ==============================
+   Garis Pemisah
+============================== */
+
+.participant-table-divider {
+  width: calc(100% - 48px);
+  margin: 0 24px;
+  border-bottom: 1px solid #E1E7E3;
+  box-sizing: border-box;
+}

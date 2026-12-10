@@ -1,0 +1,202 @@
+
+/* ==============================
+   Event Registration Peserta
+============================== */
+
+.register-event-peserta {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #F4F6F2;
+}
+
+/* Main Content */
+
+.register-event-main {
+  position: relative;
+  margin-left: 280px;
+  padding: 36px 40px 60px 0;
+  width: calc(100% - 320px);
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Heading */
+
+.register-event-heading {
+  position: absolute;
+  top: 36px;
+  left: 0;
+}
+
+.register-event-heading h1 {
+  font-family: "Inter", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: 0.08em;
+  color: #26352F;
+}
+
+.register-event-heading p {
+  margin-top: 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.08em;
+  color: #858A86;
+}
+
+/* Registration Card */
+
+.registration-card {
+  position: relative;
+  width: 100%;
+  height: 750px;
+  margin-top: 130px;
+  padding: 28px 30px;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+}
+
+/* Card Heading */
+
+.registration-card-heading h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0.06em;
+  color: #26352F;
+}
+
+.registration-card-heading p {
+  margin-top: 7px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0.06em;
+  color: #858A86;
+}
+
+/* Informasi Event */
+
+.registration-event-info {
+  margin-top: 33px;
+}
+
+.registration-event-info h3 {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 19px;
+  letter-spacing: 0.06em;
+  color: #24594C;
+}
+
+.registration-event-info p {
+  margin-top: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0.06em;
+  color: #858A86;
+}
+
+/* Registration Form */
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  width: 506px;
+  max-width: 100%;
+  margin-top: 36px;
+}
+
+.registration-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 19px;
+}
+
+.registration-form-group label {
+  margin-bottom: 9px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  color: #26352F;
+}
+
+.registration-form-group input {
+  width: 100%;
+  height: 46px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  border-radius: 9px;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.20);
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: #26352F;
+}
+
+.registration-form-group input::placeholder {
+  color: #858A86;
+  opacity: 1;
+}
+
+/* Tombol Aksi */
+
+.registration-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 70px;
+}
+
+.submit-registration-button,
+.back-detail-button {
+  height: 44px;
+  border-radius: 9px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submit-registration-button {
+  width: 223px;
+  background: #24594C;
+  border: none;
+  color: #FFFFFF;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.20);
+}
+
+.submit-registration-button:hover {
+  background: #194638;
+}
+
+.back-detail-button {
+  width: 223px;
+  background: #FFFFFF;
+  border: 1px solid #E1E7E3;
+  color: #24594C;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.20);
+}
+
+.back-detail-button:hover {
+  background: #E8EFEA;
+}
